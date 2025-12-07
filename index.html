@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">  
+    <head>  
+        <meta charset="UTF-8">
+    <meta name="author" content="Kushal">
+    <meta name="description" content="My first web page">
+        <title> My First Web Page </title>
+        <link rel="icon" href="html5.png" type="image/x-icon">
+        <style> 
+            html {
+                font-size: 22px;
+            }
+            body {
+                background-color: rgb(50, 23, 23);
+                color: whitesmoke;
+            }
+            /* Table styling so borders / grid lines are visible */
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                max-width: 800px;
+                margin: 1rem 0;
+            }
+            th, td {
+                border: 1px solid rgba(255,255,255,0.18);
+                padding: 0.5rem 0.75rem;
+                text-align: left;
+            }
+            caption {
+                caption-side: top;
+                font-weight: 600;
+                margin-bottom: 0.5rem;
+            }
+        </style>
+    </head>
+    <body>  
+    <header>
+        <h1> Hello World!</h1>
+        <p> I am learning frontend! </p>
+        <!-- <figure>
+            <img src="images\IMG_3364.jpg" alt="ME!" title="I am learning HTML!">
+            <figcaption> This is me! </figcaption>
+        </figure> -->
+        
+        <hr>
+
+        <nav>   
+            <ul>    
+                <li>
+                    <a href="#html">Learning HTML</a>
+                </li>
+                <li>
+                    <a href="#fav-places">My Vacation</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+        <hr>
+
+        <main>
+        <section id="html">
+        <h2> h2 TAG</h2>
+        <p> La la la </p>
+        </section>
+
+        <hr>
+
+    <article id="daily-sched">
+        <h3> My Daily Schedule </h3>
+
+        <p>Let me tell you how:</p>
+
+        <p>I learn <em>HTML</em> in the morning.<br>
+        I practice CSS in the afternoon.</p>
+
+        <section>
+            <aside>
+                <details>
+                    <summary>Click to know <mark>why I practice CSS</mark> in the afternoon?</summary>
+                    <p>Because afternoons are for CSS, <time datetime="14:00">2 PM</time> to <time datetime="16:00">4 PM</time>.</p>
+                </details>
+            </aside>
+        </section>
+
+        <p>I do <strong>JS</strong> projects in the evening.</p>
+
+        <table>
+            <caption>Daily Schedule Table</caption>
+            <thead> 
+                <tr>
+                <th> &nbsp; </th>
+                <th scope="col">Time</th>
+                <th scope="col">Activity</th>
+            </tr>
+            </thead>
+            <tbody> 
+                <tr>
+                <th scope="row"> Morning</th>
+                <td>8 AM - 11 AM</td>
+                <td>Learning HTML</td>
+            </tr>
+            <tr>
+                <th scope="row"> Afternoon</th>
+                <td>2 PM - 4 PM</td>
+                <td>Practicing CSS</td>
+            </tr>
+            <tr>
+                <th scope="row"> Evening</th>
+                <td rowspan="2">All other times</td>
+                <td>Doing JS Projects</td>
+            </tr>
+            <tr>
+                <th> Night</th>
+                <td>Timepass</td>
+
+            </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">This is my daily schedule.</td>
+                </tr>
+            </tfoot>
+            
+        </table>
+    </article>
+
+        <br>
+
+        <section id="hobbies">
+        <p> Things I love doing: </p>
+        <ul>    
+            <li>Play guitar.</li>
+            <li>Listen to music.</li>
+            <li>Tour the world.</li>
+        </ul>
+        </section>
+
+        <section id="fav-places">
+        <p> My favourite 3 places: </p>
+        <ol>    
+            <li>Sonmarg.
+                <br>
+                <img src="images/sonmarg.jpg" alt="Sonmarg" title="Beautiful Sonmarg" width="627" height="837" loading="lazy">
+            </li>
+            <li>Nainital.</li>
+            <li>Bir. Learn more from here: <a href="https://www.thrillophilia.com/bir-billing">BIR</a></li>
+        </ol>
+        </section>
+
+        <!-- <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language</dd>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets</dd>
+            <dt>JS</dt>
+            <dd>JavaScript</dd>
+        </dl> -->
+
+
+        <hr>
+        I've heard good things about this place:
+        <address>
+            123, Some Street,<br>
+            Some City,<br>
+            Some Country.<br>
+            Email: <a href="mailto:kushal.trived.2005@gmail.com">kushal.trived.2005@gmail.com</a><br>
+        </address>
+
+        <article id="Contact">
+            <h2> Contact-Me!</h2>
+            <p>I'd like to hear from you!</p>
+            
+            <form action="https://httpbin.org/get" method="get">
+                <fieldset>
+                    <legend> Personal Information </legend>
+                
+                
+                <p>
+                    <label for="first-name">First Name:</label>
+                    <input type="text" name="first-name" id="first-name"
+                    placeholder="Enter your first name"
+                    autocomplete="on" required autofocus>
+                </p>
+
+                <p>
+                    <label for="password">Password:</label>
+                    <input type="password" name="password" id="password"
+                    placeholder="Enter password">
+                </p>
+
+                <p>
+                    <label for="telephone">Phone:</label>
+                    <input type="tel" name="telephone" id="telephone"
+                    placeholder="Enter phone number"
+                    pattern = "[0-9]{3}[]0-9]{3}[0-9]{4}" required>
+                </p>
+
+                <p>
+                    <label for="decade">Favorite Decade:</label>
+                    <input type="number" name="decade" id="decade"
+                    placeholder="Enter your fav decade"
+                    min="1950" max="2020" step="10" value="1980">
+                </p>
+
+                <p>
+                    <label for="coffee">Do you like coffee?</label>
+                    <select name="coffee" id="coffee">
+                        <optgroup label="coffees" id="coffees">
+                            <option value="reg-coffee">Regular Coffee</option>
+                            <option value="decaf-coffee">Decaf Coffee</option>
+                        </optgroup>
+                        <optgroup label="specialty-coffees" id="specialty-coffees">
+                            <option value="latte" selected>Latte</option>
+                            <option value="cappuccino">Cappuccino</option>
+                        </optgroup>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="coffee">Do you like coffee?</label>
+                    <input type="text" name="coffeess" id="coffeess" list="coffee-list" placeholder="Select coffee type">
+                    <datalist id="coffee-list">
+                        <option value="Regular Coffee">
+                        <option value="Decaf Coffee">
+                        <option value="Latte">
+                        <option value="Cappuccino">
+                    </datalist>
+                </p>
+
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>What is your favorite food?</legend>
+                    <p>
+                        <input type="radio" name="food" id="pizza" value="Pizza" checked>
+                        <label for="pizza">Pizza</label>
+
+                        <input type="radio" name="food" id="sushi" value="Sushi">
+                        <label for="sushi">Sushi</label>
+
+                        <input type="radio" name="food" id="pasta" value="Pasta">
+                        <label for="pasta">Pasta</label>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Do you have pets?</legend>
+                    <p>
+                        <input type="checkbox" name="pets" id="dog" value="Dog" checked>
+                        <label for="dog">Dog</label>
+
+                        <input type="checkbox" name="pets" id="cat" value="Cat">
+                        <label for="cat">Cat</label>
+
+                        <input type="checkbox" name="pets" id="bird" value="Bird">
+                        <label for="bird">Bird</label>
+
+                        <input type="checkbox" name="pets" id="Fish" value="Fish">
+                        <label for="Fish">Fish</label>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Send me a message</legend>
+                    <label for="msg">Your Message:</label>
+                    <br>
+                    <textarea name="msg" id="msg" cols="30" rows="5"
+                    placeholder="Type your message here..."></textarea>
+                </fieldset>
+                
+                <br>
+                <button type="submit">Submit</button>
+                <button type="submit" formaction="https://httpbin.org/post" formmethod="post">Submit via POST</button>
+                <button type="reset">reset</button>
+                
+            </form>
+
+        </article>
+
+        </main>
+        <hr>
+
+    <footer>
+
+        &lt;&lt; <a href="about.html">This is how you write</a> &gt;&gt;
+        <p>     
+            <a href="#">Back to Top</a>
+        </p>
+        <hr>
+    </footer>
+
+    </body>
+</html>
